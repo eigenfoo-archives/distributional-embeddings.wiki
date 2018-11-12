@@ -1,6 +1,4 @@
-# Timeline
-
-## Goals
+# Goals
 
 Nov. 17th: Finish implementing Gaussian embeddings (with one of the energy functions).
 
@@ -12,4 +10,4 @@ Dec. 6th: Personal due date. Expect a week for contingencies.
 
 Dec. 13th: Final due date and presentation.
 
-## Notes
+# Notes
